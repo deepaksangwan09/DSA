@@ -22,6 +22,7 @@ A code repo for learning DSA
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/deepaksangwan09/DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/deepaksangwan09/DSA/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 | [2351-first-letter-to-appear-twice](https://github.com/deepaksangwan09/DSA/tree/master/2351-first-letter-to-appear-twice) |
+| [3884-first-matching-character-from-both-ends](https://github.com/deepaksangwan09/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sliding Window
 |  |
 | ------- |
@@ -33,6 +34,7 @@ A code repo for learning DSA
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/deepaksangwan09/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0567-permutation-in-string](https://github.com/deepaksangwan09/DSA/tree/master/0567-permutation-in-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/deepaksangwan09/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
 | ------- |
