@@ -11,6 +11,7 @@ A code repo for learning DSA
 | [0424-longest-repeating-character-replacement](https://github.com/deepaksangwan09/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0496-next-greater-element-i](https://github.com/deepaksangwan09/DSA/tree/master/0496-next-greater-element-i) |
 | [0567-permutation-in-string](https://github.com/deepaksangwan09/DSA/tree/master/0567-permutation-in-string) |
+| [2295-replace-elements-in-an-array](https://github.com/deepaksangwan09/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2351-first-letter-to-appear-twice](https://github.com/deepaksangwan09/DSA/tree/master/2351-first-letter-to-appear-twice) |
 ## String
 |  |
@@ -54,6 +55,7 @@ A code repo for learning DSA
 | [0739-daily-temperatures](https://github.com/deepaksangwan09/DSA/tree/master/0739-daily-temperatures) |
 | [1313-decompress-run-length-encoded-list](https://github.com/deepaksangwan09/DSA/tree/master/1313-decompress-run-length-encoded-list) |
 | [1672-richest-customer-wealth](https://github.com/deepaksangwan09/DSA/tree/master/1672-richest-customer-wealth) |
+| [2295-replace-elements-in-an-array](https://github.com/deepaksangwan09/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/deepaksangwan09/DSA/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## Monotonic Stack
 |  |
@@ -98,4 +100,8 @@ A code repo for learning DSA
 |  |
 | ------- |
 | [2351-first-letter-to-appear-twice](https://github.com/deepaksangwan09/DSA/tree/master/2351-first-letter-to-appear-twice) |
+## Simulation
+|  |
+| ------- |
+| [2295-replace-elements-in-an-array](https://github.com/deepaksangwan09/DSA/tree/master/2295-replace-elements-in-an-array) |
 <!---LeetCode Topics End-->
