@@ -34,6 +34,7 @@ A code repo for learning DSA
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/deepaksangwan09/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0189-rotate-array](https://github.com/deepaksangwan09/DSA/tree/master/0189-rotate-array) |
 | [0567-permutation-in-string](https://github.com/deepaksangwan09/DSA/tree/master/0567-permutation-in-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/deepaksangwan09/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
@@ -50,6 +51,7 @@ A code repo for learning DSA
 | ------- |
 | [0001-two-sum](https://github.com/deepaksangwan09/DSA/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/deepaksangwan09/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0189-rotate-array](https://github.com/deepaksangwan09/DSA/tree/master/0189-rotate-array) |
 | [0496-next-greater-element-i](https://github.com/deepaksangwan09/DSA/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/deepaksangwan09/DSA/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/deepaksangwan09/DSA/tree/master/0739-daily-temperatures) |
@@ -66,6 +68,7 @@ A code repo for learning DSA
 ## Math
 |  |
 | ------- |
+| [0189-rotate-array](https://github.com/deepaksangwan09/DSA/tree/master/0189-rotate-array) |
 | [0292-nim-game](https://github.com/deepaksangwan09/DSA/tree/master/0292-nim-game) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/deepaksangwan09/DSA/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## Brainteaser
