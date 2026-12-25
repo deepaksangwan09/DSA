@@ -35,6 +35,7 @@ A code repo for learning DSA
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/deepaksangwan09/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0189-rotate-array](https://github.com/deepaksangwan09/DSA/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/deepaksangwan09/DSA/tree/master/0283-move-zeroes) |
 | [0567-permutation-in-string](https://github.com/deepaksangwan09/DSA/tree/master/0567-permutation-in-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/deepaksangwan09/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
@@ -52,6 +53,7 @@ A code repo for learning DSA
 | [0001-two-sum](https://github.com/deepaksangwan09/DSA/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/deepaksangwan09/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0189-rotate-array](https://github.com/deepaksangwan09/DSA/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/deepaksangwan09/DSA/tree/master/0283-move-zeroes) |
 | [0496-next-greater-element-i](https://github.com/deepaksangwan09/DSA/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/deepaksangwan09/DSA/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/deepaksangwan09/DSA/tree/master/0739-daily-temperatures) |
