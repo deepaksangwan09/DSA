@@ -8,6 +8,7 @@ A code repo for learning DSA
 | ------- |
 | [0001-two-sum](https://github.com/deepaksangwan09/DSA/tree/master/0001-two-sum) |
 | [0076-minimum-window-substring](https://github.com/deepaksangwan09/DSA/tree/master/0076-minimum-window-substring) |
+| [0268-missing-number](https://github.com/deepaksangwan09/DSA/tree/master/0268-missing-number) |
 | [0424-longest-repeating-character-replacement](https://github.com/deepaksangwan09/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0496-next-greater-element-i](https://github.com/deepaksangwan09/DSA/tree/master/0496-next-greater-element-i) |
 | [0567-permutation-in-string](https://github.com/deepaksangwan09/DSA/tree/master/0567-permutation-in-string) |
@@ -53,6 +54,7 @@ A code repo for learning DSA
 | [0001-two-sum](https://github.com/deepaksangwan09/DSA/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/deepaksangwan09/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0189-rotate-array](https://github.com/deepaksangwan09/DSA/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/deepaksangwan09/DSA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/deepaksangwan09/DSA/tree/master/0283-move-zeroes) |
 | [0496-next-greater-element-i](https://github.com/deepaksangwan09/DSA/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/deepaksangwan09/DSA/tree/master/0503-next-greater-element-ii) |
@@ -71,6 +73,7 @@ A code repo for learning DSA
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/deepaksangwan09/DSA/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/deepaksangwan09/DSA/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/deepaksangwan09/DSA/tree/master/0292-nim-game) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/deepaksangwan09/DSA/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## Brainteaser
@@ -100,6 +103,7 @@ A code repo for learning DSA
 ## Bit Manipulation
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/deepaksangwan09/DSA/tree/master/0268-missing-number) |
 | [2351-first-letter-to-appear-twice](https://github.com/deepaksangwan09/DSA/tree/master/2351-first-letter-to-appear-twice) |
 ## Counting
 |  |
@@ -109,4 +113,12 @@ A code repo for learning DSA
 |  |
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/deepaksangwan09/DSA/tree/master/2295-replace-elements-in-an-array) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/deepaksangwan09/DSA/tree/master/0268-missing-number) |
+## Sorting
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/deepaksangwan09/DSA/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
