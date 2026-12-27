@@ -56,6 +56,7 @@ A code repo for learning DSA
 | [0189-rotate-array](https://github.com/deepaksangwan09/DSA/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/deepaksangwan09/DSA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/deepaksangwan09/DSA/tree/master/0283-move-zeroes) |
+| [0485-max-consecutive-ones](https://github.com/deepaksangwan09/DSA/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/deepaksangwan09/DSA/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/deepaksangwan09/DSA/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/deepaksangwan09/DSA/tree/master/0739-daily-temperatures) |
